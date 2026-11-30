@@ -17,7 +17,7 @@
 	<img id="myImg" src="img/pic_bulboff.gif">
 
 	<button 
-		onclick="document.getElementById('myImg').src='img/pic_bulboff.gif'"
+		onclick="turnOff()"
 	>
 
 		Turn off the light
@@ -33,9 +33,9 @@
 			// นำ userName แสดงผลที่่ id ชื่อว่า statusText
 			document.getElementById('statusText').textContent = userName+'เปิดไฟ'
 		}
-		function turnOff(){(document.getElementById('myImg').src='img/pic_bulbOn.gif'
+		function turnOff(){
 			document.getElementById('myImg').src='img/pic_bulbOff.gif'
-			let userName userName = document.getElementById('userName').values
+			let userName = document.getElementById('userName').values
 			document.getElementById('statusText').textContent = userName+'ปิดไฟ'
 		}
 			
